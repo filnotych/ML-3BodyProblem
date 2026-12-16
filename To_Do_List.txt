@@ -1,8 +1,120 @@
-Create neural network (NN):
-  - Normalized data ✅
-  - Learn pytorch?
-  - Decide structure (how many layers/parameters)
-  - Create test NN
-  - Separate file into Learning, Testing, Validation
-  - Create a Overleaf file as a report
-  - 
+3 BODY PROBLEM — PROJECT TO-DO LIST
+Last updated: 16 December 2026
+
+STATUS
+[x] Completed
+[~] In progress / partially completed
+[ ] Pending or not yet verified
+
+
+1. PROJECT INFRASTRUCTURE
+--------------------------------------------------
+
+[x] Create a shared GitHub repository
+[x] Establish a common Git history
+[x] Create task-based feature branches
+[x] Distribute development responsibilities
+[ ] Create a shared Overleaf report
+
+
+2. DATA EXPLORATION AND PREPROCESSING
+--------------------------------------------------
+Branch: feature/preprocessing
+Primary contributor: Sergio
+
+[x] Initial data exploration and visualisation
+[ ]
+
+
+3. NEURAL NETWORK IMPLEMENTATION
+--------------------------------------------------
+Branch: feature/model
+Primary contributor: Phil
+
+[x] Begin learning the PyTorch framework
+[~] Define the initial neural network architecture
+[x] Implement initial model.py
+[x] Implement initial training.py
+[~] Develop test_model.py
+[ ] Verify input and output tensor dimensions
+[ ] Test forward propagation
+[ ] Test loss calculation and backpropagation
+[ ] Verify the optimiser updates model parameters
+[ ] Test the model on a small training subset
+[ ] Verify that the model can overfit a small dataset
+[ ] Integrate the final preprocessing pipeline
+[ ] Train the first baseline neural network
+[ ] Save the trained model and training history
+
+
+4. JUPYTER NOTEBOOK
+--------------------------------------------------
+Branch: feature/model
+Primary contributor: Max
+
+[x] Set up Jupyter in VS Code
+[x] Create the initial notebook
+[ ]
+
+
+5. BASELINE MODEL EVALUATION
+--------------------------------------------------
+Branch: feature/evaluation
+Contributor: To be agreed
+
+[ ] Create tasks
+
+
+6. MODEL OPTIMISATION
+--------------------------------------------------
+Branch: feature/model
+
+[ ] Investigate the number of hidden layers
+[ ] Investigate the number of neurons per layer
+[ ] Investigate activation functions
+[ ] Optimise the learning rate
+[ ] Investigate different batch sizes
+[ ] Investigate the number of training epochs
+[ ] Implement early stopping if necessary
+[ ] Investigate overfitting and regularisation
+[ ] Compare raw, normalised and transformed inputs
+[ ] Investigate class-weighted loss if necessary
+[ ] Investigate feature selection
+[ ] Record all experiments and validation metrics
+[ ] Select the final model using validation performance
+
+
+7. FINAL SCIENTIFIC EVALUATION
+--------------------------------------------------
+Branch: feature/evaluation
+
+[ ] Evaluate the selected model
+
+
+8. SCIENTIFIC REPORT
+--------------------------------------------------
+Shared responsibility
+
+[ ] Write the introduction and physical motivation
+[ ] Describe the three-body scattering problem
+[ ] Describe the simulation dataset
+[ ] Document data preprocessing
+[ ] Explain the neural network architecture
+[ ] Describe the training methodology
+[ ] Present model optimisation experiments
+[ ] Present classification results
+[ ] Discuss physical interpretation and limitations
+[ ] Write the conclusion
+[ ] Document reproducibility instructions
+[ ] Final review by all group members
+
+
+9. OPTIONAL EXTENSIONS
+--------------------------------------------------
+
+[ ] Predict MERGE outcomes
+[ ] Predict second-generation black hole formation (2gBBH)
+[ ] Predict the TRIPLE outcome
+[ ] Investigate multi-task learning
+[ ] Investigate alternative machine learning architectures
+[ ] Evaluate additional simulation datasets if available
